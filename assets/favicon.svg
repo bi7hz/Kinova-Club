@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KINOVA CLUB">
+  <defs>
+    <linearGradient id="mark" x1="8" y1="6" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D6FF3F"/>
+      <stop offset=".48" stop-color="#6DFF82"/>
+      <stop offset="1" stop-color="#18E6FF"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#060808"/>
+  <path d="M10 14.5C10 10.9 12.9 8 16.5 8h31C51.1 8 54 10.9 54 14.5v35C54 53.1 51.1 56 47.5 56h-31C12.9 56 10 53.1 10 49.5v-35Z" fill="url(#mark)" filter="url(#glow)"/>
+  <path d="M19 43V21h5.6v8.1L31.5 21H38l-8.1 9.2L39 43h-6.8l-6.1-8.7-1.5 1.7v7H19Zm21.2 0L33.1 21h6l4 14.2L47.2 21H53l-7.3 22h-5.5Z" fill="#06100E"/>
+</svg>
